@@ -33,14 +33,14 @@ import path.
 ## Install
 
 ```
-go get github.com/mscrnt/mviewer/go
-go install github.com/mscrnt/mviewer/go/cmd/mview@latest
+go get github.com/Artist-Alley-Org/mviewer/go@go-port
+go install github.com/Artist-Alley-Org/mviewer/go/cmd/mview@go-port
 ```
 
 ## Library
 
 ```go
-import mview "github.com/mscrnt/mviewer/go"
+import mview "github.com/Artist-Alley-Org/mviewer/go"
 
 // Simple path.
 glb, err := mview.ConvertBytesToGLB(in)
