@@ -45,7 +45,7 @@ func ConvertToGLBContext(ctx context.Context, r io.Reader, w io.Writer, opts ...
 	}
 
 	doc := gltf.NewDocument()
-	doc.Asset.Generator = "github.com/mscrnt/mviewer/go"
+	doc.Asset.Generator = "github.com/Artist-Alley-Org/mviewer/go"
 
 	materialIndex, err := buildMaterials(ctx, doc, scene, entries, &o)
 	if err != nil {

@@ -1,4 +1,4 @@
-module github.com/mscrnt/mviewer/go
+module github.com/Artist-Alley-Org/mviewer/go
 
 go 1.23
 

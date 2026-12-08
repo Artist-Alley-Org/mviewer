@@ -1,4 +1,4 @@
-// Command mview is a thin CLI over the github.com/mscrnt/mviewer/go
+// Command mview is a thin CLI over the github.com/Artist-Alley-Org/mviewer/go
 // library. It exists to give the library a verification tool and
 // makes one-off .mview → .glb conversion possible from any shell
 // without a Go runtime in the loop.
@@ -9,7 +9,7 @@
 //	mview thumb in.mview out.jpg
 //
 // Build:
-//	go install github.com/mscrnt/mviewer/go/cmd/mview@latest
+//	go install github.com/Artist-Alley-Org/mviewer/go/cmd/mview@go-port
 package main
 
 import (
@@ -23,7 +23,7 @@ import (
 	"sort"
 	"syscall"
 
-	mview "github.com/mscrnt/mviewer/go"
+	mview "github.com/Artist-Alley-Org/mviewer/go"
 )
 
 func main() {
@@ -47,7 +47,7 @@ func main() {
 	case "thumb":
 		err = runThumb(ctx, args)
 	case "version":
-		fmt.Println("mview (github.com/mscrnt/mviewer/go)")
+		fmt.Println("mview (github.com/Artist-Alley-Org/mviewer/go)")
 		return
 	case "-h", "--help", "help":
 		usage()
